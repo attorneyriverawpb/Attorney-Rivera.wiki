@@ -10,9 +10,9 @@ To receive updates or to apply for a green card visit us at Rivera Law Offices, 
 What is a Temporary Visa?
 Non-immigrant visa or Temporary Visa is the people who want to come to the United States for a limited time. This allows them to take part in specified activities (such as studying, visiting, or working) until their permitted time in the U.S. runs out.
 Students and businessmen make up the largest groups of non-immigrant visa holders. Non-immigrant visas are also issued for tourists, exchange visitors, and workers with some kind of speciality that is deficient in the U.S. workforce. 
-Need help to apply for a temporary visa call Attorney Rivera, West Palm Beach or visit one of our immigration attorneys who are more than willing to help you with any of your queries.
+Need help to apply for a temporary visa call Attorney Rivera, West Palm Beach or visit one of our [immigration attorneys](https://attorneyrivera.com/immigration-attorney/) who are more than willing to help you with any of your queries.
 Applying for Immigration Benefits
-After figuring out what type of visa or green card you're suitable for, you'll need to figure out how to get it. Most people must acquire a visa at a U.S. consulate before departing for the United States. If you're already in the United States legally, you must meet certain standards in order to be able to submit an application to adjust your status to permanent resident or to convert your status to another type of visa or you could meet with an immigration attorney to help change the status of your visa.
+After figuring out what type of visa or green card you're suitable for, you'll need to figure out how to get it. Most people must acquire a visa at a U.S. consulate before departing for the United States. If you're already in the United States legally, you must meet certain standards in order to be able to submit an application to adjust your status to permanent resident or to convert your status to another type of visa or you could meet with an [immigration attorney](https://attorneyrivera.com/immigration-attorney/) to help change the status of your visa.
 Where to Find the U.S. Immigration Laws?
 The chances for a visa or green card are found under the U.S. federal law. You can find these laws in the Immigration and Nationality Act. But it’s easier to visit an immigration attorney, like Attorney Rivera, West Palm Beach. Here the Attorneys will take good care of you and they will make sure that your query or help is solved.
 
@@ -23,4 +23,4 @@ It is crucial that you have an immigration attorney while processing your employ
 Deportation and Removal
 You should always have an immigration attorney while facing deportation, you and your family could be separated indefinitely and you would want to make sure your rights are protected. If you have a relative detained, he or she may be entitled to be released without a bond or by paying the minimum possible bond.
 If you have a relative detained please call Attorney Rivera or email us.
-For additional information, you can contact us or reach out to our at Attorney Rivera, West Palm Beach.
+For additional information, you can contact us or reach out to an [immigration attorney](https://attorneyrivera.com/immigration-attorney/) at Attorney Rivera, West Palm Beach.
